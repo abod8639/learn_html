@@ -1,0 +1,44 @@
+body{
+  background-color: rgb(183, 181, 181);
+}
+
+
+.test{
+  color: slateblue;
+  font-size: 20px;
+  font-weight: bold ;
+}
+
+.devH1{
+  background-color: tomato;
+  
+}
+
+.nano{
+  color: red;
+  background-color: aqua;
+  top: auto;
+}
+
+.image{
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  border: 20px  ;
+  border-color: turquoise;
+
+}
+
+.video{
+  width: 400px;
+  height: 400px;
+  border: 20px  ;
+  border-color: turquoise;
+}
+
+.audio{
+  width: 400px;
+}
+
+
+
